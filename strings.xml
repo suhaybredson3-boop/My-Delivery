@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">MY DELIVERY</string>
+    <string name="brand_name">MY DELIVERY</string>
+    <string name="brand_tagline">Delivery Made Easy.</string>
+    <string name="cd_official_logo">MY DELIVERY official logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_cart">Shopping cart</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_search">Search products</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_buyer_badge">Buyer Marketplace</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Shop Local Stores</string>
+    <string name="onboarding_desc_1">Browse verified sellers and everyday essentials across approved marketplace categories.</string>
+    <string name="onboarding_title_2">Multi-Seller Cart</string>
+    <string name="onboarding_desc_2">Add items from multiple companies into one cart—each seller receives their own dedicated order.</string>
+    <string name="onboarding_title_3">Direct Payment &amp; Status Updates</string>
+    <string name="onboarding_desc_3">Pay each seller directly with clear instructions and follow your order status from confirmation to delivery.</string>
+
+    <!-- Auth: Buyer Login & Registration -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to your buyer account to shop on MY DELIVERY.</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_placeholder">buyer@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_no_account">New to MY DELIVERY?</string>
+    <string name="login_create_account">Create Buyer Account</string>
+    <string name="register_title">Create Buyer Account</string>
+    <string name="register_subtitle">Join MY DELIVERY as a buyer. Seller accounts are managed on the web portal.</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="register_terms">I confirm this is a buyer account and agree to MY DELIVERY terms.</string>
+    <string name="register_button">Create Buyer Account</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_sign_in">Sign In</string>
+    <string name="auth_phase2_notice">Phase 2 local session mode — Firebase project my-delivery-dbbed will be linked after schema confirmation.</string>
+
+    <!-- Validation -->
+    <string name="error_name_required">Please enter your full name.</string>
+    <string name="error_email_invalid">Please enter a valid email address.</string>
+    <string name="error_phone_invalid">Please enter a valid phone number.</string>
+    <string name="error_password_short">Password must be at least 6 characters.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_terms_required">Please accept the buyer account confirmation.</string>
+
+    <!-- Main Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Shell -->
+    <string name="home_search_hint">Search products, stores, or brands…</string>
+    <string name="home_hero_title">Everyday Marketplace</string>
+    <string name="home_hero_subtitle">Fresh products from trusted companies, delivered with ease.</string>
+    <string name="home_categories_title">Categories</string>
+    <string name="home_see_more">See More</string>
+    <string name="home_categories_pending_title">Categories Awaiting Configuration</string>
+    <string name="home_categories_pending_desc">The 14 approved non-pharmacy categories will load from Firebase in Phase 3 once confirmed.</string>
+    <string name="home_featured_title">Featured Products</string>
+    <string name="home_popular_title">Popular Products</string>
+    <string name="home_new_arrivals_title">New Arrivals</string>
+    <string name="home_catalog_pending_desc">Live product listings from my-delivery-dbbed will appear here in Phase 3.</string>
+    <string name="home_product_slot_title">Awaiting Product Catalog</string>
+    <string name="home_product_slot_seller">Verified Seller</string>
+    <string name="register_buyer_only_badge">Buyer Account Only</string>
+
+    <!-- Other Tabs & Settings -->
+    <string name="categories_screen_title">All Categories</string>
+    <string name="favorites_screen_title">Saved Favorites</string>
+    <string name="orders_screen_title">My Orders</string>
+    <string name="profile_screen_title">Buyer Profile</string>
+    <string name="notifications_screen_title">Notifications</string>
+    <string name="profile_buyer_role_chip">Buyer Account</string>
+    <string name="profile_open_settings">App Settings &amp; Theme</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_theme_light">Light Mode</string>
+    <string name="settings_theme_dark">Dark Mode</string>
+    <string name="settings_preferences_section">Preferences</string>
+    <string name="settings_notifications_title">Order &amp; Marketplace Alerts</string>
+    <string name="settings_notifications_subtitle">Receive order status updates and store notifications</string>
+    <string name="settings_about_section">Application Info</string>
+    <string name="settings_app_role_label">Account Mode</string>
+    <string name="settings_app_role_value">Buyer Only</string>
+    <string name="settings_package_label">Package ID</string>
+    <string name="settings_version_label">Version</string>
+    <string name="phase_pending_badge">Ready for Phase %1$d</string>
+</resources>
