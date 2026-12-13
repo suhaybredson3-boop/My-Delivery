@@ -1,22 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# MY DELIVERY — Native Android Buyer App
 
-# Run and deploy your AI Studio app
+A mobile-first Android marketplace app for MY DELIVERY buyers.
 
-This contains everything you need to run your app locally.
+## Current project status
 
-View your app in AI Studio: https://ai.studio/apps/7041f5a3-278c-45b8-865d-5341c591036b
+This repository contains the Phase 2 native Android foundation:
+- Kotlin + Jetpack Compose + Material 3
+- Application ID: `com.aistudio.mydelivery.vqrkzm`
+- Minimum Android version: API 24
+- Brand color: `#168B45`
+- Official MY DELIVERY logo, launcher icons, and bundled fonts
+- Splash, onboarding, buyer login/registration UI, home shell, bottom navigation, profile, notifications shell, and theme settings
+- Light / Dark / System theme preference stored locally with DataStore
 
-## Run Locally
+**Important:** Authentication is currently a local Phase 2 demo implementation. Firebase Auth and Firestore are not connected yet. Product catalog, category grids, cart, checkout, favorites, order history, and live notifications remain planned integration work. Do not use local demo authentication for real customer accounts or production orders.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+## Product decisions already reflected in the project
 
+- Buyer-only Android app. Seller management remains on the MY DELIVERY website.
+- No Pharmacy category.
+- One checkout can create one separate order per seller/company, containing that seller's items.
+- Buyers pay each seller directly; MY DELIVERY does not collect payment in the app in the initial release.
+- No live driver GPS tracking.
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+## Open the project
+
+1. Download or clone this repository.
+2. Open the project root in Android Studio.
+3. Allow Gradle sync to finish.
+4. Run the `:app` configuration on an Android device or emulator.
+
+## Firebase integration — not yet configured
+
+The app is intended to connect to the existing Firebase project `my-delivery-dbbed`. Before enabling Firebase:
+- Confirm the existing website's Firestore collection and field schema.
+- Confirm the Firebase Authentication sign-in methods.
+- Add the matching Android `google-services.json` locally from the Firebase project settings.
+- Keep service-account keys, signing keystores, passwords, and private API secrets out of this public repository.
+- Preserve existing Firestore data and security rules. Do not create a replacement Firebase project or overwrite rules as part of app setup.
+
+## Build notes
+
+The Android application module is in `app/`. Gradle dependency versions are managed in `gradle/libs.versions.toml`.
+
+A successful Phase 2 build/test was reported by Google AI Studio. This repository has not yet been independently rebuilt from this checkout after upload.
